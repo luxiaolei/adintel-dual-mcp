@@ -1,0 +1,50 @@
+{
+  "name": "adintel-dual-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.luxiaolei/adintel-dual-mcp",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "description": "Zero-dependency, read-only Node.js ESM stdio MCP server for deterministic Meta Ad Library URL normalization and Amazon ASIN Mode A/B field-boundary auditing.",
+  "author": "IntelliFin Tools",
+  "repository": "luxiaolei/adintel-dual-mcp",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "stdio",
+    "meta-ad-library",
+    "amazon-asin",
+    "bsr",
+    "csv",
+    "deduplication",
+    "zero-dependency"
+  ],
+  "files": [
+    "server.mjs",
+    "src/",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./meta": "./src/meta.js",
+    "./amazon": "./src/amazon.js",
+    "./mcp": "./src/mcp.js",
+    "./server": "./server.mjs"
+  },
+  "bin": {
+    "adintel-mcp": "./server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./server.mjs"
+  }
+}

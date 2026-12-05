@@ -1,0 +1,15 @@
+# Smithery MCP configuration: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    additionalProperties: false
+    properties: {}
+    description: Zero configuration required. Runs locally over stdio with no API keys or network requests.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['./server.mjs'],
+      env: {}
+    })
+  exampleConfig: {}
