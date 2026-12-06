@@ -1,7 +1,7 @@
 # AdIntel Dual MCP
 
 > **Free MIT Local MCP (`$0`) vs. Browser Capture Extensions (`$29` One-Time Pro)**: This repository provides a free MIT-licensed Node.js stdio MCP server (`0` dependencies, `0` network calls, `0` API keys) for normalizing exported Meta Ad Library records and auditing Amazon ASIN Mode A/B schemas.
-> **Optional In-Browser Capture**: Need 1-click Chrome DOM export before running local audits? Companion extensions **AdScope** (`tools.intellifin.org/adscope`, CWS ID `jmigcgdcpoghgkbokfelloifipklndbf`, up to 500 Meta ads/batch) and **ASINPulse** (`tools.intellifin.org/asinpulse`, CWS ID `gcjhpekakbcemolnbmplaaaankbhdmoi`, Amazon US `/s` and `/dp/` BSR capture) include a free 20-row tier or a flat **$29 one-time Pro license** (no subscription).
+> **Optional In-Browser Capture & Video Hook Audit**: Need 1-click Chrome DOM export before running local audits? Companion extensions **AdScope** (`tools.intellifin.org/adscope`, CWS ID `jmigcgdcpoghgkbokfelloifipklndbf`, up to 500 Meta ads/batch) and **ASINPulse** (`tools.intellifin.org/asinpulse`, CWS ID `gcjhpekakbcemolnbmplaaaankbhdmoi`, Amazon US `/s` and `/dp/` BSR capture) include a free 20-row tier or a flat **$29 one-time Pro license** (no subscription). Need shot-by-shot 0-3s hook breakdowns from exported Meta ad MP4s? Try **[AdHook X-Ray](https://tools.intellifin.org/adhook-xray)** (free daily check, `$9` for 25 runs, or `$29` for 120 runs).
 
 <!-- mcp-name: io.github.luxiaolei/adintel-dual-mcp -->
 
@@ -12,6 +12,7 @@ Zero-dependency, read-only Node.js (`>=20.0.0`) ESM stdio MCP server implementin
 | **AdIntel Dual MCP (This Repo)** | Exported Meta Ad Library & Amazon ASIN JSON/CSV payloads | Local Node.js `>=20` `stdio` (`readOnlyHint: true`, `openWorldHint: false`) | **Free (`MIT`)** |
 | **AdScope Chrome Extension** | Live Meta Ad Library browser DOM | Local Chrome capture to CSV/JSON (up to 500 ads/batch in Pro) | **Free (20 rows/run) / `$29` one-time** |
 | **ASINPulse Chrome Extension** | Live Amazon US `/s` search & `/dp/` detail DOM | Local Mode A bulk search + Mode B `/dp/` BSR & fee CSV export | **Free (20 rows/run) / `$29` one-time** |
+| **[AdHook X-Ray](https://tools.intellifin.org/adhook-xray)** | Exported competitor MP4/WebM clips or SRT/scripts | 0-3s hook score, beat timeline, CSV/JSON & remake brief | **Free daily check / `$9` (25) or `$29` (120)** |
 
 ## 30-Second Local Setup
 
