@@ -1,5 +1,7 @@
 # AdIntel Dual MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-luxiaolei-adintel-dual-mcp-dc707024/badge.svg)](https://www.tensorblock.co/mcp/servers/github-luxiaolei-adintel-dual-mcp-dc707024)
+
 > **Free MIT Local MCP (`$0`) vs. Browser Capture Extensions (`$29` One-Time Pro)**: This repository provides a free MIT-licensed Node.js stdio MCP server (`0` dependencies, `0` network calls, `0` API keys) for normalizing exported Meta Ad Library records and auditing Amazon ASIN Mode A/B schemas.
 > **Optional In-Browser Capture & Video Hook Audit**: Need 1-click Chrome DOM export before running local audits? Companion extensions **AdScope** (`tools.intellifin.org/adscope`, CWS ID `jmigcgdcpoghgkbokfelloifipklndbf`, up to 500 Meta ads/batch) and **ASINPulse** (`tools.intellifin.org/asinpulse`, CWS ID `gcjhpekakbcemolnbmplaaaankbhdmoi`, Amazon US `/s` and `/dp/` BSR capture) include a free 20-row tier or a flat **$29 one-time Pro license** (no subscription). Need shot-by-shot 0-3s hook breakdowns from exported Meta ad MP4s? Try **[AdHook X-Ray](https://tools.intellifin.org/adhook-xray)** (free daily check, `$9` for 25 runs, or `$29` for 120 runs).
 
